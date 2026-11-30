@@ -35,6 +35,9 @@ Solução de integração e análise de dados operacionais, desde a coleta e tra
 | [AlfaLabs — Customer Success Analytics](https://murilonathandc.github.io/MuriloNathanDC/projetos/alfalabs.html) | Aplicação analítica para acompanhar risco de churn, comportamento e adoção de funcionalidades. | Python · Streamlit · PostgreSQL |
 | [Central de Gestão de BDOs](https://murilonathandc.github.io/MuriloNathanDC/projetos/central-bdos.html) | Gestão de ocorrências, responsáveis, prazos, histórico e notificações. | Apps Script · JavaScript · HTML · CSS |
 | [Portal de Produção por Agente](https://murilonathandc.github.io/MuriloNathanDC/projetos/portal-producao-agentes.html) | Indicadores e histórico individual para conferência e gestão da produtividade. | BI · SQL · Desenvolvimento web |
+
+| [Consulta e Exploração de CNPJs](https://murilonathandc.github.io/MuriloNathanDC/projetos/consulta-cnpjs.html) | Estudo exploratório de consulta a API pública a partir de uma lista de CNPJs; notebook em evolução. | Python · Pandas · Requests |
+| [Análise de Remuneração no Paraná](https://murilonathandc.github.io/MuriloNathanDC/projetos/analise-remuneracao-parana.html) | Notebook exploratório com limpeza, estatísticas e visualizações de remuneração por cargo e instituição. | Python · Pandas · Matplotlib · Seaborn |
 | Inteligência Comercial e Integração de Dados | Análises comerciais e integração de informações provenientes de TOTVS Protheus e SAP. | Power BI · SQL · ETL |
 | Roteirização e Inteligência Geográfica | Mapeamento e distribuição de trilhas operacionais para equipes de campo. | GPX · OsmAnd · MDM |
 
